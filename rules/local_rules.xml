@@ -1,0 +1,16 @@
+<!-- Custom Wazuh rules for the detection-rule lab.
+     Start from a rule that already fires in your lab, then narrow or widen it.
+     Use IDs in the 100000+ range, which Wazuh reserves for local rules. -->
+<group name="local,lab,">
+
+  <!-- Example structure only. Replace the match text and level after you test it. -->
+  <!--
+  <rule id="100001" level="10">
+    <if_sid>5716</if_sid>
+    <match>Failed password</match>
+    <description>Lab: repeated failed SSH login (replace with your tuned rule)</description>
+    <group>authentication_failures,lab,</group>
+  </rule>
+  -->
+
+</group>
